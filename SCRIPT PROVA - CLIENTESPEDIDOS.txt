@@ -1,0 +1,27 @@
+SCRIPT PROVA - CLIENTES/PEDIDOS
+
+CREATE TABLE clientes (
+    id_clientes INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL
+);
+
+--------------------------------------------------------------------------
+INSERT INTO clientes (nome, email) VALUES
+('Gabrielly Souza', 'gabsouza@email.com'),
+('Mirella Brolezi', 'mibrolezi@email.com'),
+('Maria Eduarda Urbano', 'dudaurbano@email.com');
+
+--------------------------------------------------------------------------
+CREATE TABLE pedidos (
+    id_clientes INT AUTO_INCREMENT PRIMARY KEY,
+    data_pedido VARCHAR(100) NOT NULL,
+    status VARCHAR(100) NOT NULL
+);
+
+--------------------------------------------------------------------------
+INSERT INTO pedidos (id_clientes, data_pedido, status) VALUES
+(1, '2025-08-01', 'enviado'),
+(2, '2025-08-02', 'preparando'),
+(3, '2025-08-03', 'cancelado');
+

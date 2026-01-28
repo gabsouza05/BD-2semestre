@@ -1,0 +1,39 @@
+SCRIPT PROVA - LOCAÇÕES
+
+CREATE TABLE locacoes (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    cliente_nome VARCHAR(100) NOT NULL,
+    filme VARCHAR(100) NOT NULL,
+    categoria VARCHAR(50) NOT NULL,
+    valor DECIMAL(10,2) NOT NULL,
+    data_locacao DATE NOT NULL,
+    status VARCHAR(20) NOT NULL
+);
+
+------------------------------------------------------------
+INSERT INTO locacoes (cliente_nome, filme, categoria, valor, data_locacao, status) VALUES
+('Camila Duarte', 'Jogos Vorazes', 'Suspense', 6.36, '2025-04-11', 'cancelado'),
+('Emanuel Farias', 'O Senhor dos Anéis', 'Ficção', 25.81, '2025-09-21', 'cancelado'),
+('Carlos Eduardo Rocha', 'O habitante', 'Terror', 11.00, '2025-05-08', 'pendente'),
+('Luigi Novaes', 'O Senhor dos Anéis', 'Terror', 19.25, '2025-08-07', 'pendente'),
+('Rafael da Mata', 'Toy Story', 'Terror', 20.42, '2025-07-06', 'cancelado'),
+('Ana Beatriz Castro', 'Jogos Vorazes', 'Terror', 5.96, '2025-10-25', 'cancelado'),
+('Yuri Barros', 'O Exorcista', 'Comédia', 23.61, '2025-06-17', 'pendente'),
+('Joana da Rosa', 'Pantera Negra', 'Romance', 11.70, '2025-05-22', 'cancelado'),
+('Isadora Campos', 'O Exorcista', 'Suspense', 8.56, '2025-06-22', 'cancelado'),
+('Evelyn da Rosa', 'Titanic', 'Suspense', 16.63, '2025-11-29', 'cancelado'),
+('Miguel Sales', 'Velozes e Furiosos', 'Animação', 5.79, '2025-01-16', 'entregue'),
+('Ana Sophia Araújo', 'Minions', 'Documentário', 24.54, '2025-08-14', 'entregue'),
+('Clara Gomes', 'A Origem', 'Comédia', 10.64, '2024-11-24', 'entregue'),
+('Alice da Conceição', 'Duna', 'Romance', 24.66, '2025-04-01', 'entregue'),
+('Vitor Araújo', 'Coringa', 'Romance', 25.00, '2025-08-14', 'entregue'),
+('Emanuel Costa', 'Pantera Negra', 'Romance', 3.66, '2025-03-20', 'cancelado'),
+('Fernando Castro', 'Frozen', 'Romance', 19.81, '2025-07-27', 'cancelado'),
+('Luana da Rocha', 'Minions', 'Comédia', 8.60, '2025-10-13', 'cancelado'),
+('Luiz Henrique Correia', 'Pantera Negra', 'Animação', 13.29, '2025-07-13', 'entregue'),
+('Natália da Rosa', 'Titanic', 'Suspense', 16.37, '2025-04-14', 'cancelado'),
+('Letícia Araújo', 'Coringa', 'Animação', 4.35, '2025-05-25', 'entregue'),
+('Isaac Nascimento', 'Elementos', 'Ação', 7.41, '2025-01-28', 'entregue'),
+('Sarah Araújo', 'Elementos', 'Animação', 3.71, '2024-11-19', 'entregue');
+
+
